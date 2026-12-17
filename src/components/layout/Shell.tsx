@@ -1,4 +1,4 @@
-import React, { ReactNode } from 'react';
+﻿import React, { ReactNode } from 'react';
 import { useLocation, useNavigate } from 'react-router-dom';
 import { Sidebar } from './Sidebar';
 import { Topbar } from './Topbar';
@@ -60,6 +60,9 @@ export function Shell({ children }: { children: ReactNode }) {
         >
           <div className="animate-fade-in">{children}</div>
         </main>
+        <footer className="mx-auto w-full max-w-[1500px] px-4 pb-6 sm:px-6 lg:px-8 text-center text-xs text-slate-400">
+          Desarrollado por el Ingeniero Estiben Rafael Capdevilla Pacheco
+        </footer>
       </div>
 
       <ToastContainer />
@@ -72,3 +75,4 @@ export function Shell({ children }: { children: ReactNode }) {
     </div>
   );
 }
+
